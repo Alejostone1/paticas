@@ -1,0 +1,10 @@
+{
+  "hostType": "lan",
+  "lanType": "ip",
+  "dev": true,
+  "minify": false,
+  "urlRandomness": "IF0R4gA",
+  "https": false,
+  "scheme": null,
+  "devClient": false
+}
